@@ -1,42 +1,95 @@
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+/* http://meyerweb.com/eric/tools/css/reset/ 
+   v2.0 | 20110126
+   License: none (public domain)
+*/
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
 }
-
-html,
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
 body {
-  max-width: 100vw;
-  overflow-x: hidden;
+	line-height: 1;
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* asegura que ocupe toda la ventana */
 }
 
-body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+main {
+  flex: 1; /* hace que el contenido crezca y empuje el footer */
 }
 
-* {
-  box-sizing: border-box;
-  padding: 0;
-  margin: 0;
+ol, ul {
+	list-style: none;
+}
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
 }
 
-a {
-  color: inherit;
-  text-decoration: none;
+/* ===== Paleta y ajustes (verde saludable) ===== */
+    :root{
+      /* Primary (verde saludable) */
+      --bs-primary: #28a745;          /* botones, enlaces, acentos */
+      --bs-primary-rgb: 40,167,69;
+
+      /* Secundario energético (naranja) – reservado para futuros acentos */
+      --color-energy: #ff7f11;
+
+      /* Neutros */
+      --color-bg: #f8f9fa;            /* fondo claro */
+      --color-text: #212529;          /* texto principal */
+    }
+
+    /* Navbar con verde más oscuro para contraste AA */
+    .bg-green-dark{ background-color:#218838; }
+    .navbar.bg-green-dark.navbar-dark{
+      --bs-navbar-color: rgba(255,255,255,.85);
+      --bs-navbar-hover-color:#fff;
+      --bs-navbar-brand-color:#fff;
+      --bs-navbar-toggler-border-color: rgba(255,255,255,.25);
+    }
+
+    /* Footer limpio */
+    footer{ background: var(--color-bg); }
+
+    /* Utilidades menores */
+    .logo-mark{ letter-spacing:.5px; }
+    .w-fit{ width:fit-content; }
+
+    /*Clases*/
+
+.bi {
+  font-size: 2rem;
 }
 
-@media (prefers-color-scheme: dark) {
-  html {
-    color-scheme: dark;
-  }
-}
+   /* ===== Card Plan ===== */
